@@ -1,0 +1,25 @@
+{
+    "datasets": {
+        "sms_spam": {
+            "source": "UCI Machine Learning Repository - SMS Spam Collection",
+            "original_url": "https://archive.ics.uci.edu/dataset/228/sms+spam+collection",
+            "citation": "Almeida, T. A., Hidalgo, J. M. G., & Yamakami, A. (2011). Contributions to the study of SMS spam filtering.",
+            "type": "SMS Text Messages",
+            "raw_file": "data/raw/sms_spam_raw.csv",
+            "description": "5,572 English SMS messages tagged as ham (legitimate) or spam."
+        },
+        "email_spam": {
+            "source": "Enron Spam/Ham Public Corpus",
+            "original_url": "http://www.aueb.gr/users/ion/data/enron-spam/",
+            "citation": "Metsis, V., Androutsopoulos, I., & Paliouras, G. (2006). Spam filtering with naive Bayes - which naive Bayes?",
+            "type": "Email Messages",
+            "raw_file": "data/raw/email_spam_raw.csv",
+            "description": "5,171 email messages extracted from Enron corpus with subject/body text and ham/spam labels."
+        }
+    },
+    "license": "Public for research and academic benchmarking.",
+    "target_labels": {
+        "0": "Legitimate",
+        "1": "Spam"
+    }
+}

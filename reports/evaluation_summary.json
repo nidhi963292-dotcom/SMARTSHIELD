@@ -1,0 +1,61 @@
+{
+    "train_samples": 8040,
+    "test_samples": 2011,
+    "feature_count": 5000,
+    "best_model": "Extra Trees Classifier",
+    "models": [
+        {
+            "model_name": "Voting Classifier",
+            "accuracy": 0.9587,
+            "precision": 0.9401,
+            "recall": 0.8575,
+            "f1_score": 0.8969,
+            "true_negatives": 1567,
+            "false_positives": 23,
+            "false_negatives": 60,
+            "true_positives": 361,
+            "false_positive_rate": 0.0145,
+            "false_negative_rate": 0.1425,
+            "confusion_matrix": [
+                [
+                    1567,
+                    23
+                ],
+                [
+                    60,
+                    361
+                ]
+            ],
+            "cv_accuracy_mean": 0.9583,
+            "cv_accuracy_std": 0.0042,
+            "training_time_sec": 16.96
+        },
+        {
+            "model_name": "Extra Trees Classifier",
+            "accuracy": 0.9622,
+            "precision": 0.9528,
+            "recall": 0.8622,
+            "f1_score": 0.9052,
+            "true_negatives": 1572,
+            "false_positives": 18,
+            "false_negatives": 58,
+            "true_positives": 363,
+            "false_positive_rate": 0.0113,
+            "false_negative_rate": 0.1378,
+            "confusion_matrix": [
+                [
+                    1572,
+                    18
+                ],
+                [
+                    58,
+                    363
+                ]
+            ],
+            "cv_accuracy_mean": 0.9576,
+            "cv_accuracy_std": 0.0051,
+            "training_time_sec": 1.77
+        }
+    ],
+    "timestamp": "2026-11-29 04:30:12"
+}

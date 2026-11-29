@@ -1,0 +1,90 @@
+{
+    "dataset_shape": {
+        "rows": 10051,
+        "columns": 8,
+        "column_names": [
+            "message_id",
+            "message_type",
+            "label",
+            "label_num",
+            "char_count",
+            "word_count",
+            "sentence_count",
+            "text"
+        ]
+    },
+    "missing_values": {
+        "message_id": 0,
+        "message_type": 0,
+        "label": 0,
+        "label_num": 0,
+        "char_count": 0,
+        "word_count": 0,
+        "sentence_count": 0,
+        "text": 0
+    },
+    "label_distribution": {
+        "counts": {
+            "Legitimate": 7948,
+            "Spam": 2103
+        },
+        "percentages": {
+            "Legitimate": 79.08,
+            "Spam": 20.92
+        }
+    },
+    "message_type_distribution": {
+        "counts": {
+            "SMS": 5158,
+            "Email": 4893
+        },
+        "spam_percentages_within_type": {
+            "SMS": 12.45,
+            "Email": 29.86
+        }
+    },
+    "top_spam_keywords": {
+        "our": 1104,
+        "com": 1036,
+        "http": 1000,
+        "company": 730,
+        "www": 667,
+        "here": 593,
+        "only": 569,
+        "please": 529,
+        "information": 524,
+        "font": 515,
+        "free": 500,
+        "price": 486,
+        "statements": 476,
+        "email": 472,
+        "nbsp": 418,
+        "height": 362,
+        "its": 349,
+        "message": 327,
+        "within": 317,
+        "pills": 310
+    },
+    "top_legitimate_keywords": {
+        "ect": 13457,
+        "hou": 7044,
+        "enron": 6289,
+        "gas": 2693,
+        "com": 2674,
+        "please": 2660,
+        "deal": 2606,
+        "subject": 2590,
+        "meter": 2404,
+        "hpl": 2234,
+        "daren": 1779,
+        "thanks": 1768,
+        "corp": 1637,
+        "need": 1348,
+        "mmbtu": 1278,
+        "forwarded": 1234,
+        "should": 1149,
+        "let": 1101,
+        "our": 1071,
+        "farmer": 1063
+    }
+}
